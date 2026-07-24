@@ -1,3 +1,4 @@
+My name is Amit.
 My goal is to improve my Git and software development skills.
 I completed my graduation from IIT Goa.
 My hobby is solving different types of problems.
